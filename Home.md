@@ -10,10 +10,10 @@ PostAd is based on MVC model. For example, the search feature on the site has
 <br />
 
 ### View
-see _\app\views\posts\index.html.erb_
+* see _\app\views\posts\index.html.erb_
 ![Alt text](https://github.com/rozar17/proj2/blob/master/img/mvcView%20-%20index.jpg?raw=true "Optional Title") <br />
 
-Error Messages <br />
+* Error Messages
 Ruby helpers have nifty error messages that can be placed in forms.<br />
 Here it is placed under _form.html.erb where it can be included as a partial on other pages.<br />
 _app\views\posts\_form.html.erb_
@@ -24,10 +24,10 @@ _app\views\posts\_form.html.erb_
 
 ### Model
 For sql queries to the posts table <br />
-see _app\models\post.rb_ <br />
+* see _app\models\post.rb_ <br />
 ![Alt text](https://github.com/rozar17/proj2/blob/master/img/mvcModel%20-%20post.jpg?raw=true "Optional Title") <br />
 
-Validation rules are placed in the Model component of the MVC, for example under _app\models\post.rb_ has the following validation rules
+* Validation rules are placed in the Model component of the MVC, for example under _app\models\post.rb_ has the following validation rules
 ```
 validates :title, presence: true, length: {minimum: 4}
 ```
