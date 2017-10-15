@@ -24,7 +24,7 @@ _app\views\posts\_form.html.erb_
 
 ### Model
 For sql queries to the posts table <br />
-see _app\models\post.rb_
+see _app\models\post.rb_ <br />
 ![Alt text](https://github.com/rozar17/proj2/blob/master/img/mvcModel%20-%20post.jpg?raw=true "Optional Title") <br />
 
 Validation rules are placed in the Model component of the MVC, for example under _app\models\post.rb_ has the following validation rules
