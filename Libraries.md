@@ -1,9 +1,9 @@
 ## Libraries (Gems)
-Libraries (gems) are defined in the project under filename _Gemfile_.<br />
+Libraries (gems) are defined in the project under filename _Gemfile_.<br /><br />
 
 
 
-### clearance library
+### Clearance library
 This is defined in Gemfile as
 ```
 gem 'clearance'
@@ -11,11 +11,12 @@ gem 'clearance'
 <br />
 Ruby's Clearance library allows the developer to restrict access to pages unless for example the user is logged in. This is an inbuilt clearance helper.<br />
 See _app\controllers\posts_controller.rb_ as an example of where the code below is used.
-![Alt text](https://github.com/rozar17/proj2/blob/master/img/clearanceBeforeAction.jpg?raw=true "Optional Title") <br />
+<img src="https://github.com/rozar17/proj2/blob/master/img/clearanceBeforeAction.jpg"/> <br /><br />
 
 
 
-### sqlite library
+
+### Sqlite library
 This is defined in Gemfile as
 ```
 gem 'sqlite3'
