@@ -42,7 +42,7 @@ The Models communicates to the Database and the Controllers. <br />
    ```
 <br /><br />
 
-* Active Record Associations
+* Active Record Associations <br />
   PostAd uses the following active record associations to link the models together.
 
   * app\models\user.rb
