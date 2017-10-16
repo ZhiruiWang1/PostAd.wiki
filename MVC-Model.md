@@ -74,5 +74,4 @@ In this example:
 
 <br />
 The code below was extracted from _app\controllers\posts_controller.rb_.
-![Alt text](
 <img src="https://github.com/rozar17/proj2/blob/master/img/mvcController%20-%20posts.jpg"/> <br /><br />
