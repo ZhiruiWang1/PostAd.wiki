@@ -1,6 +1,6 @@
 ## Libraries (Gems)
-Libraries (defined as gems in rails) are defined in the project under the filename _Gemfile_.<br /><br />
-Most of the gems in the Gemfile are auto-generated, but others are added in such as _clearance_ and _devise_ gems.
+Libraries (defined as gems in rails) are defined in the project under the filename _Gemfile_.<br />
+Most of the gems in the Gemfile are auto-generated, but others are added in such as _clearance_ and _devise_ gems.<br /><br />
 
 
 
