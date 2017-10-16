@@ -49,17 +49,19 @@ The Models communicates to the Database and the Controllers. <br />
     ```
     has_many :posts
     has_many :comments
-    ```<br />
+    ```
   * app\models\post.rb
     ```
     belongs_to :user, optional: true
     has_many :comments
-    ```<br />
+    ```
   * app\models\comment.rb
     ```
     belongs_to :post
     belongs_to :user, optional: true
-    ```<br /><br />
+    ```
+
+<br /><br />
 
 
 
