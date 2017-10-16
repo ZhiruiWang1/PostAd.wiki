@@ -9,18 +9,18 @@ The Views communicates to the Controllers. <br />
 Below are two examples where it does that.
 
 * Views components
-This is an example where components are used and their properties are set. <br />
-The code below was extracted from the project _\app\views\posts\index.html.erb_. <br />
-Here we have a submit button with its properties set such as it's label, name not to show on search bar and its bootstrap look and feel properties. <br />
-<img src="https://github.com/rozar17/proj2/blob/master/img/mvcView%20-%20index.jpg"/> <br />
+  This is an example where components are used and their properties are set. <br />
+  The code below was extracted from the project _\app\views\posts\index.html.erb_. <br />
+  Here we have a submit button with its properties set such as it's label, name not to show on search bar and its bootstrap look and feel properties. <br />
+  <img src="https://github.com/rozar17/proj2/blob/master/img/mvcView%20-%20index.jpg"/> <br />
 
 
 * Error Messages
-Ruby helpers have nifty error messages that can be placed in forms (views). <br />
-The example below was extracted from _app\views\posts\_form.html.erb_ which is a partial. <br />
-Partials are pages which are used by other pages in Views. <br />
-They are defined with an "_" at the start of their filename. <br />
-<img src="https://github.com/rozar17/proj2/blob/master/img/rubyHelperErrorMsgs.jpg"/> <br /><br />
+  Ruby helpers have nifty error messages that can be placed in forms (views). <br />
+  The example below was extracted from _app\views\posts\_form.html.erb_ which is a partial. <br />
+  Partials are pages which are used by other pages in Views. <br />
+  They are defined with an "_" at the start of their filename. <br />
+  <img src="https://github.com/rozar17/proj2/blob/master/img/rubyHelperErrorMsgs.jpg"/> <br /><br />
 
 
 
