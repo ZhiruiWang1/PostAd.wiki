@@ -45,27 +45,27 @@ The Models communicates to the Database and the Controllers. <br />
 * Active Record Associations
   PostAd uses the following active record associations to link the models together.
 
- * app\models\user.rb
+  * app\models\user.rb
     ```
-   has_many :posts
-   has_many :comments
-    ```
-<br />
-
-
- * app\models\post.rb
-    ```
-   belongs_to :user, optional: true
-   has_many :comments
+    has_many :posts
+    has_many :comments
     ```
 <br />
 
 
- * app\models\comment.rb
-   ```
-   belongs_to :post
-   belongs_to :user, optional: true
-   ```
+  * app\models\post.rb
+    ```
+    belongs_to :user, optional: true
+    has_many :comments
+    ```
+<br />
+
+
+  * app\models\comment.rb
+    ```
+    belongs_to :post
+    belongs_to :user, optional: true
+    ```
 
 <br /><br />
 
