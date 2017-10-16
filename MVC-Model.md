@@ -42,6 +42,33 @@ Below's example was extracted from the project under the filename _app\models\po
    ```
 <br /><br />
 
+* Active Record Associations
+PostAd uses the following active record associations to link the models together.
+
+* app\models\user.rb
+   ```
+  has_many :posts
+  has_many :comments
+   ```
+<br />
+
+
+* app\models\post.rb
+   ```
+  belongs_to :user, optional: true
+  has_many :comments
+   ```
+<br />
+
+
+* app\models\comment.rb
+   ```
+  belongs_to :post
+  belongs_to :user, optional: true
+  ```
+
+<br /><br />
+
 
 
 ### Controllers
