@@ -27,45 +27,45 @@ Below are two examples where it does that.
 ### Models
 The Models communicates to the Database and the Controllers. <br />
 
-* Queries the database
-Below's example is from the Post model. <br /><br />
-The code is a method defined which queries the database. <br />
-It was extracted from the project under the filename _app\models\post.rb_. <br />
-<img src="https://github.com/rozar17/proj2/blob/master/img/mvcModel%20-%20post.jpg"/> <br /><br />
+* Queries the database <br />
+  Below's example is from the Post model. <br /><br />
+  The code is a method defined which queries the database. <br />
+  It was extracted from the project under the filename _app\models\post.rb_. <br />
+  <img src="https://github.com/rozar17/proj2/blob/master/img/mvcModel%20-%20post.jpg"/> <br /><br />
 
 
-* Performs validation rules
-In Ruby on Rails, the validation rules are placed in the Model component of the MVC. <br />
-Below's example was extracted from the project under the filename _app\models\post.rb_.
+* Performs validation rules <br />
+  In Ruby on Rails, the validation rules are placed in the Model component of the MVC. <br />
+  Below's example was extracted from the project under the filename _app\models\post.rb_.
    ```
    validates :title, presence: true, length: {minimum: 4}
    ```
 <br /><br />
 
 * Active Record Associations
-PostAd uses the following active record associations to link the models together.
+  PostAd uses the following active record associations to link the models together.
 
-* app\models\user.rb
-   ```
-  has_many :posts
-  has_many :comments
-   ```
+** app\models\user.rb
+    ```
+   has_many :posts
+   has_many :comments
+    ```
 <br />
 
 
-* app\models\post.rb
-   ```
-  belongs_to :user, optional: true
-  has_many :comments
-   ```
+** app\models\post.rb
+    ```
+   belongs_to :user, optional: true
+   has_many :comments
+    ```
 <br />
 
 
-* app\models\comment.rb
+** app\models\comment.rb
    ```
-  belongs_to :post
-  belongs_to :user, optional: true
-  ```
+   belongs_to :post
+   belongs_to :user, optional: true
+   ```
 
 <br /><br />
 
