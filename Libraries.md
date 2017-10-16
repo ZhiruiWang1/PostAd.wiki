@@ -1,6 +1,8 @@
 ## Libraries (Gems)
 Libraries (gems) are defined in the project under filename _Gemfile_.<br />
 
+
+
 ### clearance library
 This is defined in Gemfile as
 ```
@@ -12,6 +14,7 @@ See _app\controllers\posts_controller.rb_ as an example of where the code below 
 ![Alt text](https://github.com/rozar17/proj2/blob/master/img/clearanceBeforeAction.jpg?raw=true "Optional Title") <br />
 
 
+
 ### sqlite library
 This is defined in Gemfile as
 ```
@@ -19,23 +22,15 @@ gem 'sqlite3'
 ```
 <br />
 Sqlite is a database that's built in to Ruby. <br />
-Developers can change the configuration in Ruby to change to other databases. <br />
+Developers can change the configuration in Ruby to change to other databases. <br /><br />
 
 Tables are defined under the folder _db\migrate_. <br />
-The files are executed when running _rakes db:migrate_. <br />
+The files that make out the tables are executed when running _rakes db:migrate_. <br />
 The order of the filename that gets executed is based on the timestamps. <br />
 Once db:migrate is executed, _db\schema.rb_ is generated. <br />
-Below are the tables used for PostAd. <br />
 
-* <a href="https://github.com/ZhiruiWang1/PostAd/wiki/Libraries#users">users</a>
-* <a href="https://github.com/ZhiruiWang1/PostAd/wiki/Libraries#posts">posts</a>
-* <a href="https://github.com/ZhiruiWang1/PostAd/wiki/Libraries#comments">comments</a>
-<br />
-<br />
-
-
-
-## <a href="#users"> Table _users_ as defined under _db\schema.rb_ </a>
+PostAd _db\schema.rb_ contains the following tables:
+* users
   ```
   create_table "users", force: :cascade do |t|
     t.string "email", default: "", null: false
@@ -62,7 +57,7 @@ Below are the tables used for PostAd. <br />
 
 
 
-## <a href="#posts"> Table _posts_ as defined under _db\schema.rb_ </a>
+* posts
   ```
   create_table "posts", force: :cascade do |t|
     t.string "title"
@@ -82,7 +77,7 @@ Below are the tables used for PostAd. <br />
 
 
 
-## <a href="#comments"> Table _comments_ as defined under _db\schema.rb_ </a>
+* comments
   ```
   create_table "comments", force: :cascade do |t|
     t.string "username"
@@ -95,3 +90,6 @@ Below are the tables used for PostAd. <br />
     t.index ["user_id"], name: "index_comments_on_user_id"
   end
   ```
+
+
+[[see schema.rb file|https://github.com/ZhiruiWang1/PostAd/blob/sign_up/db/schema.rb]]
